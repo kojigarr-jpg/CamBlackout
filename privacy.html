@@ -18,14 +18,19 @@
 <li>復帰操作の音量キー押下回数の設定値</li>
 <li>無料使用期間の開始日時</li>
 <li>買い切り購入の状態（購入済みかどうか）</li>
+<li>動作確認の結果、および前回の録画が正常に終了したかどうか</li>
+<li>消灯前の音量（復帰時に元へ戻すため）</li>
 </ul></li>
-<li><p><strong>カメラ・マイクについて</strong></p><p>本アプリはカメラおよびマイクにアクセスしません。撮影・録画は端末の純正カメラアプリが行い、録画データは純正カメラアプリおよび端末のストレージで管理されます。本アプリが録画データを取得・送信することはありません。</p></li>
+<li><p><strong>カメラ・マイクについて</strong></p><p>「バックグラウンド録画」では、利用者が「録画スタート」を押したとき（動作確認の録画を含む）に限り、本アプリがカメラを使用して動画を撮影し、マイクを使用して音声を録音します。マイクを許可しない場合は、音声なしで録画します。録画中は、アプリを閉じているときや画面を消しているときも撮影・録音を続けます。録画中は通知を表示し、アプリまたは通知からいつでも停止できます。</p><p>録画データは、端末のストレージ（Movies/CamBlackout）にのみ保存します。本アプリが録画データを開発者や第三者へ送信することはありません。動作確認用の動画は、確認後に自動で削除します。保存された動画は、利用者がギャラリー等のアプリから削除できます。本アプリをアンインストールしても、保存済みの動画は端末に残ります。</p><p>「消灯録画」では、撮影・録画は端末の純正カメラアプリが行い、本アプリはその録画データを取得しません。</p></li>
 <li><p><strong>利用する権限について</strong></p>
 <ul>
+<li>カメラ：バックグラウンド録画で動画を撮影するために使用します。</li>
+<li>マイク：バックグラウンド録画で音声を録音するために使用します。</li>
+<li>ストレージへの書き込み（Android 9以前のみ）：録画した動画を端末に保存するために使用します。</li>
 <li>他のアプリの上に表示（重ねて表示）：録画中に黒画面をカメラ画面の上に表示するために使用します。</li>
-<li>システム設定の変更：消灯時に画面を最低光度にし、復帰時に元の明るさへ戻すために使用します。</li>
-<li>通知：消灯待機サービスの通知表示に使用します。</li>
-<li>フォアグラウンドサービス：消灯ボタンおよび黒画面の表示を維持するために使用します。利用者の明示的な操作によってのみ開始され、アプリまたは通知から停止できます。</li>
+<li>通知：録画中および消灯待機中の通知表示に使用します。</li>
+<li>フォアグラウンドサービス：バックグラウンド録画の継続、ならびに消灯ボタンおよび黒画面の表示を維持するために使用します。利用者の明示的な操作によってのみ開始され、アプリまたは通知から停止できます。</li>
+<li>起動時の実行：再起動後に、消灯前の音量へ戻すために使用します。</li>
 </ul></li>
 <li><p><strong>広告配信に関する情報（広告ID・端末情報等）</strong></p><p>本アプリでは、第三者配信の広告サービス「Google AdMob」を利用しています。Google AdMob は広告配信および効果測定のため、広告ID（AAID）、Cookie、IPアドレス、端末情報等を自動取得する場合があります。買い切り購入後は広告は表示されません。</p></li>
 <li><p><strong>アプリ内購入について</strong></p><p>本アプリの買い切り購入は Google Play を通じて行われます。決済情報（クレジットカード情報等）は Google が処理し、開発者が取得することはありません。本アプリは Google Play から購入の有無のみを確認します。</p></li>
@@ -40,7 +45,7 @@
 <h2>4. お問い合わせ窓口</h2>
 <p>本アプリのプライバシーポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。</p>
 <p>連絡先メールアドレス：kojigarr@gmail.com</p>
-<p>制定日：2026年12月21日</p>
+<p>制定日：2026年12月21日<br>改定日：2026年12月26日</p>
 </section>
 <hr>
 <section lang="en" id="en">
@@ -54,14 +59,19 @@
 <li>Your volume-key press count settings for restoring the screen</li>
 <li>The start date and time of the free trial period</li>
 <li>Your one-time purchase status (whether you have purchased)</li>
+<li>The result of the operation checks, and whether the last recording ended normally</li>
+<li>The volume before blackout (to restore it afterward)</li>
 </ul></li>
-<li><p><strong>Camera and microphone</strong></p><p>The App does not access the camera or microphone. Recording is performed by your device's stock camera app, and recorded data is managed by the stock camera app and your device storage. The App does not obtain or transmit recorded data.</p></li>
+<li><p><strong>Camera and microphone</strong></p><p>In "Background recording", the App uses the camera to record video and the microphone to record sound only when you tap "Start recording" (including the recording made for the operation check). If you do not allow the microphone, video is recorded without sound. While recording, the App continues to use the camera and microphone even when the App is closed or the screen is off. A notification is shown while recording, and you can stop at any time from the App or the notification.</p><p>Recordings are saved only to your device storage (Movies/CamBlackout). The App never transmits recordings to the developer or any third party. The video made for the operation check is deleted automatically afterward. You can delete saved videos with your gallery or another app. Saved videos remain on your device even if you uninstall the App.</p><p>In "Blackout recording", recording is performed by your device's stock camera app, and the App does not obtain that recorded data.</p></li>
 <li><p><strong>Permissions used</strong></p>
 <ul>
+<li>Camera: used to record video in background recording.</li>
+<li>Microphone: used to record sound in background recording.</li>
+<li>Write to storage (Android 9 and earlier only): used to save recorded videos to your device.</li>
 <li>Display over other apps: used to show a black screen over the camera app while recording.</li>
-<li>Modify system settings: used to set the screen to minimum brightness during blackout and restore the original brightness afterward.</li>
-<li>Notifications: used to show the standby service notification.</li>
-<li>Foreground service: used to keep the blackout button and black screen active. It is started only by your explicit action and can be stopped from the App or its notification.</li>
+<li>Notifications: used to show a notification while recording and during blackout standby.</li>
+<li>Foreground service: used to continue background recording and to keep the blackout button and black screen active. It is started only by your explicit action and can be stopped from the App or its notification.</li>
+<li>Run at startup: used to restore the volume from before blackout after a restart.</li>
 </ul></li>
 <li><p><strong>Advertising information (advertising ID, device information, etc.)</strong></p><p>The App uses the third-party advertising service Google AdMob. Google AdMob may automatically collect the advertising ID (AAID), cookies, IP address, and device information for ad delivery and measurement. Ads are not shown after the one-time purchase.</p></li>
 <li><p><strong>In-app purchase</strong></p><p>The one-time purchase in the App is processed through Google Play. Payment information (such as credit card details) is handled by Google and is never obtained by the developer. The App only checks with Google Play whether a purchase exists.</p></li>
@@ -76,7 +86,7 @@
 <h2>4. Contact</h2>
 <p>For inquiries about this Privacy Policy, please contact:</p>
 <p>Email: kojigarr@gmail.com</p>
-<p>Effective date: December 21, 2026</p>
+<p>Effective date: December 21, 2026<br>Last updated: December 26, 2026</p>
 </section>
 <hr>
 <section lang="es" id="es">
@@ -90,14 +100,19 @@
 <li>Su configuración de número de pulsaciones de las teclas de volumen para restaurar la pantalla</li>
 <li>La fecha y hora de inicio del período de prueba gratuito</li>
 <li>El estado de su compra única (si ha realizado la compra)</li>
+<li>El resultado de las comprobaciones de funcionamiento y si la última grabación terminó con normalidad</li>
+<li>El volumen anterior al apagado de la pantalla (para restaurarlo después)</li>
 </ul></li>
-<li><p><strong>Cámara y micrófono</strong></p><p>La Aplicación no accede a la cámara ni al micrófono. La grabación la realiza la aplicación de cámara predeterminada de su dispositivo, y los datos grabados son gestionados por dicha aplicación y el almacenamiento del dispositivo. La Aplicación no obtiene ni transmite datos grabados.</p></li>
+<li><p><strong>Cámara y micrófono</strong></p><p>En la «grabación en segundo plano», la Aplicación usa la cámara para grabar vídeo y el micrófono para grabar sonido únicamente cuando usted pulsa el botón de iniciar la grabación (incluida la grabación de la comprobación de funcionamiento). Si no permite el micrófono, el vídeo se graba sin sonido. Durante la grabación, la Aplicación sigue usando la cámara y el micrófono aunque esté cerrada o la pantalla esté apagada. Mientras se graba se muestra una notificación, y puede detener la grabación en cualquier momento desde la Aplicación o la notificación.</p><p>Las grabaciones se guardan únicamente en el almacenamiento de su dispositivo (Movies/CamBlackout). La Aplicación nunca transmite las grabaciones al desarrollador ni a terceros. El vídeo de la comprobación de funcionamiento se elimina automáticamente después. Puede eliminar los vídeos guardados con la galería u otra aplicación. Los vídeos guardados permanecen en su dispositivo aunque desinstale la Aplicación.</p><p>En la «grabación con pantalla apagada», la grabación la realiza la aplicación de cámara predeterminada de su dispositivo, y la Aplicación no obtiene esos datos grabados.</p></li>
 <li><p><strong>Permisos utilizados</strong></p>
 <ul>
+<li>Cámara: se usa para grabar vídeo en la grabación en segundo plano.</li>
+<li>Micrófono: se usa para grabar sonido en la grabación en segundo plano.</li>
+<li>Escritura en el almacenamiento (solo Android 9 y versiones anteriores): se usa para guardar los vídeos en su dispositivo.</li>
 <li>Mostrar sobre otras aplicaciones: se usa para mostrar una pantalla negra sobre la aplicación de cámara mientras graba.</li>
-<li>Modificar los ajustes del sistema: se usa para poner la pantalla al brillo mínimo durante el apagado y restaurar el brillo original después.</li>
-<li>Notificaciones: se usa para mostrar la notificación del servicio en espera.</li>
-<li>Servicio en primer plano: se usa para mantener activos el botón de apagado y la pantalla negra. Solo se inicia mediante su acción explícita y puede detenerse desde la Aplicación o su notificación.</li>
+<li>Notificaciones: se usa para mostrar una notificación durante la grabación y mientras el servicio está en espera.</li>
+<li>Servicio en primer plano: se usa para continuar la grabación en segundo plano y para mantener activos el botón de apagado y la pantalla negra. Solo se inicia mediante su acción explícita y puede detenerse desde la Aplicación o su notificación.</li>
+<li>Ejecutarse al inicio: se usa para restaurar, tras un reinicio, el volumen anterior al apagado de la pantalla.</li>
 </ul></li>
 <li><p><strong>Información publicitaria (ID de publicidad, información del dispositivo, etc.)</strong></p><p>La Aplicación utiliza el servicio de publicidad de terceros Google AdMob. Google AdMob puede recopilar automáticamente el ID de publicidad (AAID), cookies, la dirección IP y la información del dispositivo para la entrega y medición de anuncios. Los anuncios no se muestran después de la compra única.</p></li>
 <li><p><strong>Compra dentro de la aplicación</strong></p><p>La compra única en la Aplicación se procesa a través de Google Play. La información de pago (como los datos de la tarjeta de crédito) es gestionada por Google y nunca es obtenida por el desarrollador. La Aplicación solo comprueba con Google Play si existe una compra.</p></li>
@@ -112,7 +127,7 @@
 <h2>4. Contacto</h2>
 <p>Para consultas sobre esta Política de privacidad, contacte con:</p>
 <p>Correo electrónico: kojigarr@gmail.com</p>
-<p>Fecha de entrada en vigor: 21 de diciembre de 2026</p>
+<p>Fecha de entrada en vigor: 21 de diciembre de 2026<br>Última actualización: 26 de diciembre de 2026</p>
 </section>
 <hr>
 <section lang="zh-CN" id="zh-CN">
@@ -126,14 +141,19 @@
 <li>您为恢复屏幕而设置的音量键按下次数</li>
 <li>免费试用期的开始日期和时间</li>
 <li>您的一次性购买状态（是否已购买）</li>
+<li>功能检查的结果，以及上次录制是否正常结束</li>
+<li>黑屏前的音量（用于之后恢复）</li>
 </ul></li>
-<li><p><strong>相机和麦克风</strong></p><p>本应用不访问相机或麦克风。录制由您设备的系统相机应用完成，录制数据由系统相机应用和设备存储管理。本应用不会获取或传输录制数据。</p></li>
+<li><p><strong>相机和麦克风</strong></p><p>在“后台录制”中，仅当您点按开始录制按钮时（包括功能检查时的录制），本应用才会使用相机录制视频，并使用麦克风录制声音。如果您不允许使用麦克风，则录制无声视频。录制期间，即使本应用已关闭或屏幕已熄灭，本应用仍会继续使用相机和麦克风。录制期间会显示通知，您可随时从本应用或通知中停止录制。</p><p>录制的视频仅保存在您设备的存储空间中（Movies/CamBlackout）。本应用绝不会将录制的视频传输给开发者或任何第三方。功能检查所用的视频会在检查后自动删除。您可以使用图库等应用删除已保存的视频。即使卸载本应用，已保存的视频仍会保留在设备上。</p><p>在“黑屏录制”中，录制由您设备的系统相机应用完成，本应用不会获取该录制数据。</p></li>
 <li><p><strong>使用的权限</strong></p>
 <ul>
+<li>相机：用于在后台录制中拍摄视频。</li>
+<li>麦克风：用于在后台录制中录制声音。</li>
+<li>写入存储空间（仅限 Android 9 及更早版本）：用于将录制的视频保存到设备。</li>
 <li>在其他应用上层显示：用于在录制时在相机应用上方显示黑屏。</li>
-<li>修改系统设置：用于在黑屏时将屏幕设为最低亮度，并在之后恢复原亮度。</li>
-<li>通知：用于显示待机服务通知。</li>
-<li>前台服务：用于保持黑屏按钮和黑屏处于活动状态。仅在您的明确操作下启动，可从本应用或其通知中停止。</li>
+<li>通知：用于在录制期间和黑屏待机期间显示通知。</li>
+<li>前台服务：用于持续进行后台录制，并保持黑屏按钮和黑屏处于活动状态。仅在您的明确操作下启动，可从本应用或其通知中停止。</li>
+<li>开机时运行：用于在重启后恢复黑屏前的音量。</li>
 </ul></li>
 <li><p><strong>广告信息（广告ID、设备信息等）</strong></p><p>本应用使用第三方广告服务 Google AdMob。Google AdMob 可能会为广告投放和效果衡量自动收集广告ID（AAID）、Cookie、IP地址和设备信息。一次性购买后将不再显示广告。</p></li>
 <li><p><strong>应用内购买</strong></p><p>本应用的一次性购买通过 Google Play 处理。付款信息（如信用卡信息）由 Google 处理，开发者绝不会获取。本应用仅向 Google Play 确认是否存在购买。</p></li>
@@ -148,7 +168,7 @@
 <h2>4. 联系方式</h2>
 <p>如对本隐私政策有疑问，请联系：</p>
 <p>电子邮件：kojigarr@gmail.com</p>
-<p>生效日期：2026年12月21日</p>
+<p>生效日期：2026年12月21日<br>更新日期：2026年12月26日</p>
 </section>
 <hr>
 <section lang="fr" id="fr">
@@ -162,14 +182,19 @@
 <li>Vos réglages du nombre d'appuis sur les touches de volume pour restaurer l'écran</li>
 <li>La date et l'heure de début de la période d'essai gratuite</li>
 <li>L'état de votre achat unique (si vous avez effectué l'achat)</li>
+<li>Le résultat des vérifications de fonctionnement et si le dernier enregistrement s'est terminé normalement</li>
+<li>Le volume avant l'extinction de l'écran (pour le restaurer ensuite)</li>
 </ul></li>
-<li><p><strong>Appareil photo et microphone</strong></p><p>L'Application n'accède ni à l'appareil photo ni au microphone. L'enregistrement est effectué par l'application d'appareil photo par défaut de votre appareil, et les données enregistrées sont gérées par cette application et le stockage de l'appareil. L'Application n'obtient ni ne transmet de données enregistrées.</p></li>
+<li><p><strong>Appareil photo et microphone</strong></p><p>Dans « l'enregistrement en arrière-plan », l'Application utilise l'appareil photo pour filmer et le microphone pour enregistrer le son uniquement lorsque vous appuyez sur le bouton de démarrage de l'enregistrement (y compris l'enregistrement effectué pour la vérification de fonctionnement). Si vous n'autorisez pas le microphone, la vidéo est enregistrée sans son. Pendant l'enregistrement, l'Application continue d'utiliser l'appareil photo et le microphone même lorsqu'elle est fermée ou que l'écran est éteint. Une notification est affichée pendant l'enregistrement, et vous pouvez l'arrêter à tout moment depuis l'Application ou la notification.</p><p>Les enregistrements sont sauvegardés uniquement dans le stockage de votre appareil (Movies/CamBlackout). L'Application ne transmet jamais les enregistrements au développeur ni à des tiers. La vidéo de la vérification de fonctionnement est ensuite supprimée automatiquement. Vous pouvez supprimer les vidéos enregistrées avec votre galerie ou une autre application. Elles restent sur votre appareil même si vous désinstallez l'Application.</p><p>Dans « l'enregistrement écran éteint », l'enregistrement est effectué par l'application d'appareil photo par défaut de votre appareil, et l'Application n'obtient pas ces données.</p></li>
 <li><p><strong>Autorisations utilisées</strong></p>
 <ul>
+<li>Appareil photo : utilisé pour filmer lors de l'enregistrement en arrière-plan.</li>
+<li>Microphone : utilisé pour enregistrer le son lors de l'enregistrement en arrière-plan.</li>
+<li>Écriture dans le stockage (Android 9 et versions antérieures uniquement) : utilisé pour sauvegarder les vidéos sur votre appareil.</li>
 <li>Afficher par-dessus d'autres applications : utilisé pour afficher un écran noir par-dessus l'application d'appareil photo pendant l'enregistrement.</li>
-<li>Modifier les paramètres du système : utilisé pour régler l'écran à la luminosité minimale pendant l'extinction et restaurer la luminosité d'origine ensuite.</li>
-<li>Notifications : utilisé pour afficher la notification du service en attente.</li>
-<li>Service de premier plan : utilisé pour maintenir le bouton d'extinction et l'écran noir actifs. Il ne démarre que par votre action explicite et peut être arrêté depuis l'Application ou sa notification.</li>
+<li>Notifications : utilisé pour afficher une notification pendant l'enregistrement et lorsque le service est en attente.</li>
+<li>Service de premier plan : utilisé pour poursuivre l'enregistrement en arrière-plan et pour maintenir le bouton d'extinction et l'écran noir actifs. Il ne démarre que par votre action explicite et peut être arrêté depuis l'Application ou sa notification.</li>
+<li>Exécution au démarrage : utilisé pour restaurer, après un redémarrage, le volume d'avant l'extinction de l'écran.</li>
 </ul></li>
 <li><p><strong>Informations publicitaires (identifiant publicitaire, informations sur l'appareil, etc.)</strong></p><p>L'Application utilise le service publicitaire tiers Google AdMob. Google AdMob peut collecter automatiquement l'identifiant publicitaire (AAID), les cookies, l'adresse IP et les informations sur l'appareil pour la diffusion et la mesure des annonces. Les annonces ne s'affichent plus après l'achat unique.</p></li>
 <li><p><strong>Achat intégré</strong></p><p>L'achat unique dans l'Application est traité via Google Play. Les informations de paiement (telles que les coordonnées de carte de crédit) sont gérées par Google et ne sont jamais obtenues par le développeur. L'Application vérifie uniquement auprès de Google Play si un achat existe.</p></li>
@@ -184,7 +209,7 @@
 <h2>4. Contact</h2>
 <p>Pour toute question concernant cette Politique de confidentialité, veuillez contacter :</p>
 <p>E-mail : kojigarr@gmail.com</p>
-<p>Date d'entrée en vigueur : 21 décembre 2026</p>
+<p>Date d'entrée en vigueur : 21 décembre 2026<br>Dernière mise à jour : 26 décembre 2026</p>
 </section>
 <hr>
 <section lang="de" id="de">
@@ -198,14 +223,19 @@
 <li>Ihre Einstellungen zur Anzahl der Lautstärketasten-Drücke zum Wiederherstellen des Bildschirms</li>
 <li>Das Startdatum und die Startzeit der kostenlosen Testphase</li>
 <li>Ihr Status des einmaligen Kaufs (ob Sie gekauft haben)</li>
+<li>Das Ergebnis der Funktionsprüfungen und ob die letzte Aufnahme normal beendet wurde</li>
+<li>Die Lautstärke vor der Verdunkelung (um sie danach wiederherzustellen)</li>
 </ul></li>
-<li><p><strong>Kamera und Mikrofon</strong></p><p>Die App greift weder auf die Kamera noch auf das Mikrofon zu. Die Aufnahme erfolgt durch die Standard-Kamera-App Ihres Geräts, und aufgenommene Daten werden von dieser App und dem Gerätespeicher verwaltet. Die App erhält oder übermittelt keine aufgenommenen Daten.</p></li>
+<li><p><strong>Kamera und Mikrofon</strong></p><p>Bei der „Hintergrundaufnahme“ verwendet die App die Kamera zur Videoaufnahme und das Mikrofon zur Tonaufnahme nur dann, wenn Sie auf die Schaltfläche zum Starten der Aufnahme tippen (einschließlich der Aufnahme für die Funktionsprüfung). Wenn Sie das Mikrofon nicht zulassen, wird das Video ohne Ton aufgenommen. Während der Aufnahme verwendet die App Kamera und Mikrofon weiter, auch wenn die App geschlossen oder der Bildschirm ausgeschaltet ist. Während der Aufnahme wird eine Benachrichtigung angezeigt, und Sie können die Aufnahme jederzeit in der App oder über die Benachrichtigung beenden.</p><p>Aufnahmen werden nur im Speicher Ihres Geräts gespeichert (Movies/CamBlackout). Die App übermittelt Aufnahmen niemals an den Entwickler oder an Dritte. Das Video der Funktionsprüfung wird danach automatisch gelöscht. Gespeicherte Videos können Sie mit Ihrer Galerie oder einer anderen App löschen. Sie bleiben auf Ihrem Gerät, auch wenn Sie die App deinstallieren.</p><p>Bei der „Aufnahme mit Verdunkelung“ erfolgt die Aufnahme durch die Standard-Kamera-App Ihres Geräts, und die App erhält diese Aufnahmedaten nicht.</p></li>
 <li><p><strong>Verwendete Berechtigungen</strong></p>
 <ul>
+<li>Kamera: wird verwendet, um bei der Hintergrundaufnahme Videos aufzunehmen.</li>
+<li>Mikrofon: wird verwendet, um bei der Hintergrundaufnahme Ton aufzunehmen.</li>
+<li>Schreiben in den Speicher (nur Android 9 und älter): wird verwendet, um aufgenommene Videos auf Ihrem Gerät zu speichern.</li>
 <li>Über anderen Apps anzeigen: wird verwendet, um während der Aufnahme einen schwarzen Bildschirm über der Kamera-App anzuzeigen.</li>
-<li>Systemeinstellungen ändern: wird verwendet, um den Bildschirm während der Verdunkelung auf minimale Helligkeit zu setzen und danach die ursprüngliche Helligkeit wiederherzustellen.</li>
-<li>Benachrichtigungen: wird verwendet, um die Benachrichtigung des Standby-Dienstes anzuzeigen.</li>
-<li>Vordergrunddienst: wird verwendet, um die Verdunkelungstaste und den schwarzen Bildschirm aktiv zu halten. Er wird nur durch Ihre ausdrückliche Aktion gestartet und kann in der App oder über ihre Benachrichtigung gestoppt werden.</li>
+<li>Benachrichtigungen: wird verwendet, um während der Aufnahme und im Standby eine Benachrichtigung anzuzeigen.</li>
+<li>Vordergrunddienst: wird verwendet, um die Hintergrundaufnahme fortzusetzen und die Verdunkelungstaste und den schwarzen Bildschirm aktiv zu halten. Er wird nur durch Ihre ausdrückliche Aktion gestartet und kann in der App oder über ihre Benachrichtigung gestoppt werden.</li>
+<li>Beim Start ausführen: wird verwendet, um nach einem Neustart die Lautstärke vor der Verdunkelung wiederherzustellen.</li>
 </ul></li>
 <li><p><strong>Werbeinformationen (Werbe-ID, Geräteinformationen usw.)</strong></p><p>Die App nutzt den Werbedienst Google AdMob eines Drittanbieters. Google AdMob kann für die Anzeigenauslieferung und -messung automatisch die Werbe-ID (AAID), Cookies, die IP-Adresse und Geräteinformationen erheben. Nach dem einmaligen Kauf werden keine Anzeigen mehr angezeigt.</p></li>
 <li><p><strong>In-App-Kauf</strong></p><p>Der einmalige Kauf in der App wird über Google Play abgewickelt. Zahlungsinformationen (wie Kreditkartendaten) werden von Google verarbeitet und niemals vom Entwickler erhalten. Die App prüft bei Google Play nur, ob ein Kauf vorhanden ist.</p></li>
@@ -220,7 +250,7 @@
 <h2>4. Kontakt</h2>
 <p>Bei Fragen zu dieser Datenschutzerklärung wenden Sie sich bitte an:</p>
 <p>E-Mail: kojigarr@gmail.com</p>
-<p>Gültig ab: 21. Dezember 2026</p>
+<p>Gültig ab: 21. Dezember 2026<br>Zuletzt aktualisiert: 26. Dezember 2026</p>
 </section>
 <hr>
 <section lang="pt-BR" id="pt-BR">
@@ -234,14 +264,19 @@
 <li>Suas configurações de número de pressionamentos das teclas de volume para restaurar a tela</li>
 <li>A data e a hora de início do período de teste gratuito</li>
 <li>O status da sua compra única (se você já comprou)</li>
+<li>O resultado das verificações de funcionamento e se a última gravação terminou normalmente</li>
+<li>O volume anterior ao escurecimento (para restaurá-lo depois)</li>
 </ul></li>
-<li><p><strong>Câmera e microfone</strong></p><p>O Aplicativo não acessa a câmera nem o microfone. A gravação é feita pelo aplicativo de câmera padrão do seu dispositivo, e os dados gravados são gerenciados por esse aplicativo e pelo armazenamento do dispositivo. O Aplicativo não obtém nem transmite dados gravados.</p></li>
+<li><p><strong>Câmera e microfone</strong></p><p>Na "gravação em segundo plano", o Aplicativo usa a câmera para gravar vídeo e o microfone para gravar som somente quando você toca no botão de iniciar a gravação (incluindo a gravação feita para a verificação de funcionamento). Se você não permitir o microfone, o vídeo será gravado sem som. Durante a gravação, o Aplicativo continua usando a câmera e o microfone mesmo quando está fechado ou com a tela desligada. Uma notificação é exibida durante a gravação, e você pode interrompê-la a qualquer momento no Aplicativo ou na notificação.</p><p>As gravações são salvas somente no armazenamento do seu dispositivo (Movies/CamBlackout). O Aplicativo nunca transmite as gravações ao desenvolvedor nem a terceiros. O vídeo da verificação de funcionamento é excluído automaticamente depois. Você pode excluir os vídeos salvos com a galeria ou outro aplicativo. Os vídeos salvos permanecem no dispositivo mesmo que você desinstale o Aplicativo.</p><p>Na "gravação com tela escura", a gravação é feita pelo aplicativo de câmera padrão do seu dispositivo, e o Aplicativo não obtém esses dados gravados.</p></li>
 <li><p><strong>Permissões utilizadas</strong></p>
 <ul>
+<li>Câmera: usado para gravar vídeo na gravação em segundo plano.</li>
+<li>Microfone: usado para gravar som na gravação em segundo plano.</li>
+<li>Gravação no armazenamento (somente Android 9 e versões anteriores): usado para salvar os vídeos no seu dispositivo.</li>
 <li>Exibir sobre outros aplicativos: usado para mostrar uma tela preta sobre o aplicativo de câmera durante a gravação.</li>
-<li>Modificar configurações do sistema: usado para definir a tela com brilho mínimo durante o escurecimento e restaurar o brilho original depois.</li>
-<li>Notificações: usado para mostrar a notificação do serviço em espera.</li>
-<li>Serviço em primeiro plano: usado para manter o botão de escurecimento e a tela preta ativos. Ele só é iniciado por sua ação explícita e pode ser interrompido no Aplicativo ou em sua notificação.</li>
+<li>Notificações: usado para mostrar uma notificação durante a gravação e enquanto o serviço está em espera.</li>
+<li>Serviço em primeiro plano: usado para continuar a gravação em segundo plano e para manter o botão de escurecimento e a tela preta ativos. Ele só é iniciado por sua ação explícita e pode ser interrompido no Aplicativo ou em sua notificação.</li>
+<li>Executar na inicialização: usado para restaurar, após uma reinicialização, o volume anterior ao escurecimento.</li>
 </ul></li>
 <li><p><strong>Informações de publicidade (ID de publicidade, informações do dispositivo etc.)</strong></p><p>O Aplicativo usa o serviço de publicidade de terceiros Google AdMob. O Google AdMob pode coletar automaticamente o ID de publicidade (AAID), cookies, endereço IP e informações do dispositivo para veiculação e medição de anúncios. Os anúncios não são exibidos após a compra única.</p></li>
 <li><p><strong>Compra no aplicativo</strong></p><p>A compra única no Aplicativo é processada pelo Google Play. As informações de pagamento (como dados do cartão de crédito) são tratadas pelo Google e nunca são obtidas pelo desenvolvedor. O Aplicativo apenas verifica no Google Play se existe uma compra.</p></li>
@@ -256,7 +291,7 @@
 <h2>4. Contato</h2>
 <p>Para dúvidas sobre esta Política de Privacidade, entre em contato:</p>
 <p>E-mail: kojigarr@gmail.com</p>
-<p>Data de vigência: 21 de dezembro de 2026</p>
+<p>Data de vigência: 21 de dezembro de 2026<br>Última atualização: 26 de dezembro de 2026</p>
 </section>
 <hr>
 <section lang="ko" id="ko">
@@ -270,14 +305,19 @@
 <li>화면 복원을 위한 볼륨 키 누름 횟수 설정</li>
 <li>무료 체험 기간의 시작 날짜와 시간</li>
 <li>일회성 구매 상태(구매 여부)</li>
+<li>작동 확인 결과 및 마지막 녹화가 정상적으로 종료되었는지 여부</li>
+<li>화면을 끄기 전의 음량(이후 복원하기 위함)</li>
 </ul></li>
-<li><p><strong>카메라 및 마이크</strong></p><p>본 앱은 카메라나 마이크에 접근하지 않습니다. 녹화는 기기의 기본 카메라 앱이 수행하며, 녹화된 데이터는 기본 카메라 앱과 기기 저장소에서 관리됩니다. 본 앱은 녹화된 데이터를 가져오거나 전송하지 않습니다.</p></li>
+<li><p><strong>카메라 및 마이크</strong></p><p>"백그라운드 녹화"에서는 사용자가 녹화 시작 버튼을 누른 경우(작동 확인을 위한 녹화 포함)에만 본 앱이 카메라로 동영상을 촬영하고 마이크로 소리를 녹음합니다. 마이크를 허용하지 않으면 소리 없이 녹화합니다. 녹화 중에는 앱을 닫았거나 화면이 꺼져 있어도 카메라와 마이크를 계속 사용합니다. 녹화 중에는 알림이 표시되며, 앱이나 알림에서 언제든지 중지할 수 있습니다.</p><p>녹화된 동영상은 기기 저장소(Movies/CamBlackout)에만 저장됩니다. 본 앱은 녹화된 동영상을 개발자나 제3자에게 전송하지 않습니다. 작동 확인용 동영상은 확인 후 자동으로 삭제됩니다. 저장된 동영상은 갤러리 등의 앱에서 삭제할 수 있습니다. 본 앱을 삭제해도 저장된 동영상은 기기에 남습니다.</p><p>"화면 끄기 녹화"에서는 기기의 기본 카메라 앱이 녹화를 수행하며, 본 앱은 해당 녹화 데이터를 가져오지 않습니다.</p></li>
 <li><p><strong>사용하는 권한</strong></p>
 <ul>
+<li>카메라: 백그라운드 녹화에서 동영상을 촬영하는 데 사용됩니다.</li>
+<li>마이크: 백그라운드 녹화에서 소리를 녹음하는 데 사용됩니다.</li>
+<li>저장소에 쓰기(Android 9 이하만 해당): 녹화된 동영상을 기기에 저장하는 데 사용됩니다.</li>
 <li>다른 앱 위에 표시: 녹화 중 카메라 앱 위에 검은 화면을 표시하는 데 사용됩니다.</li>
-<li>시스템 설정 변경: 화면을 끄는 동안 최소 밝기로 설정하고 이후 원래 밝기로 복원하는 데 사용됩니다.</li>
-<li>알림: 대기 서비스 알림을 표시하는 데 사용됩니다.</li>
-<li>포그라운드 서비스: 화면 끄기 버튼과 검은 화면을 활성 상태로 유지하는 데 사용됩니다. 사용자의 명시적인 조작으로만 시작되며 앱이나 알림에서 중지할 수 있습니다.</li>
+<li>알림: 녹화 중 및 대기 중에 알림을 표시하는 데 사용됩니다.</li>
+<li>포그라운드 서비스: 백그라운드 녹화를 계속하고 화면 끄기 버튼과 검은 화면을 활성 상태로 유지하는 데 사용됩니다. 사용자의 명시적인 조작으로만 시작되며 앱이나 알림에서 중지할 수 있습니다.</li>
+<li>시작 시 실행: 재시작 후 화면을 끄기 전의 음량으로 복원하는 데 사용됩니다.</li>
 </ul></li>
 <li><p><strong>광고 정보(광고 ID, 기기 정보 등)</strong></p><p>본 앱은 제3자 광고 서비스 Google AdMob을 사용합니다. Google AdMob은 광고 게재 및 효과 측정을 위해 광고 ID(AAID), 쿠키, IP 주소, 기기 정보를 자동으로 수집할 수 있습니다. 일회성 구매 후에는 광고가 표시되지 않습니다.</p></li>
 <li><p><strong>인앱 구매</strong></p><p>본 앱의 일회성 구매는 Google Play를 통해 처리됩니다. 결제 정보(신용카드 정보 등)는 Google이 처리하며 개발자는 이를 취득하지 않습니다. 본 앱은 Google Play에서 구매 존재 여부만 확인합니다.</p></li>
@@ -292,7 +332,7 @@
 <h2>4. 문의</h2>
 <p>본 개인정보 처리방침에 관한 문의는 다음으로 연락해 주세요.</p>
 <p>이메일: kojigarr@gmail.com</p>
-<p>시행일: 2026년 12월 21일</p>
+<p>시행일: 2026년 12월 21일<br>최종 수정일: 2026년 12월 26일</p>
 </section>
 </body>
 </html>
